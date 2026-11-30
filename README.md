@@ -1,6 +1,6 @@
 &nbsp;&nbsp;&nbsp;
 
-<p align="center"> <a href="https://github.com/rolzach"><img src="cooltext520110830222031.png" width="150px">
+<p align="center"> <a href="https://github.com/rolzach"><img src="cooltext520111176357325.png" width="150px">
 
 <p align="center"> <img src="Pwie_Pink_Mary_Janes_Idle_Animation.gif" width="150px">
 
